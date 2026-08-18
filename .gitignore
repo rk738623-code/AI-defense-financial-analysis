@@ -1,0 +1,51 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Model / cache
+.cache/
+models/
+*.bin
+*.safetensors
+*.gguf
+faiss_index/
+vectorstore/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data artifacts (keep source CSVs)
+*.pkl
+*.joblib
+*.h5
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / notebooks checkpoints
+*.log
+logs/
+.ipynb_checkpoints/
+
+# Distribution
+dist/
+build/
+*.egg-info/
